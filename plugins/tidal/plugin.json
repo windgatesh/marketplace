@@ -5,7 +5,7 @@
   "api": 1,
   "description": "Two calm sea themes: Deep Tide for the night and Low Tide for the day.",
   "author": "Windgate",
-  "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/tidal",
+  "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/tidal",
   "license": "MIT",
   "themes": ["themes/deep-tide.json", "themes/low-tide.json"]
 }

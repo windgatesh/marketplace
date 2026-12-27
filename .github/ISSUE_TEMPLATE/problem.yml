@@ -1,0 +1,17 @@
+name: A plugin doesn't work
+description: An error, or something that isn't right
+body:
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin and version
+      placeholder: disk-watch 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: Errors are in the plugin's log.txt. Remove anything private first.
+    validations:
+      required: true

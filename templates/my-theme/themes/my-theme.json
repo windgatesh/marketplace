@@ -1,0 +1,33 @@
+{
+  "name": "My Theme",
+  "type": "dark",
+  "colors": {
+    "window": "#141416",
+    "content": "#0e0e10",
+    "text": "#e8e8ea",
+    "muted": "#9a9aa2",
+    "faint": "#62626a",
+    "accent": "#8fb4ff",
+    "success": "#86c98f",
+    "warning": "#e3bf73",
+    "danger": "#ee7f7b"
+  },
+  "terminal": {
+    "black": "#26262a",
+    "red": "#ee7f7b",
+    "green": "#86c98f",
+    "yellow": "#e3bf73",
+    "blue": "#8fb4ff",
+    "magenta": "#c5a3f0",
+    "cyan": "#7fcfd0",
+    "white": "#cfcfd4",
+    "brightBlack": "#5a5a62",
+    "brightRed": "#f79c98",
+    "brightGreen": "#a5dcac",
+    "brightYellow": "#f0d397",
+    "brightBlue": "#b0caff",
+    "brightMagenta": "#d8bef7",
+    "brightCyan": "#a2e0e1",
+    "brightWhite": "#f6f6f8"
+  }
+}

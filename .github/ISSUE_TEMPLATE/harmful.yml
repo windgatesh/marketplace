@@ -1,0 +1,18 @@
+name: Report a harmful plugin
+description: It steals data, breaks something on purpose or isn't what it says
+title: "Harmful: "
+body:
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin
+      placeholder: disk-watch
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: Don't include passwords, addresses or anything private. This is public.
+    validations:
+      required: true

@@ -1,0 +1,10 @@
+{
+  "id": "my-theme",
+  "name": "My Theme",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Say in one sentence what it looks like.",
+  "author": "Your name",
+  "license": "MIT",
+  "themes": ["themes/my-theme.json"]
+}

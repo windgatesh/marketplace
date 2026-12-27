@@ -1,0 +1,11 @@
+{
+  "id": "my-plugin",
+  "name": "My Plugin",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Say in one sentence what it does.",
+  "author": "Your name",
+  "license": "MIT",
+  "main": "main.lua",
+  "permissions": ["run", "sessions"]
+}

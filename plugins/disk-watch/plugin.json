@@ -5,7 +5,7 @@
   "api": 1,
   "description": "Warns you when a server you connect to has a disk that is almost full.",
   "author": "Windgate",
-  "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/disk-watch",
+  "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/disk-watch",
   "license": "MIT",
   "main": "main.lua",
   "permissions": ["run", "sessions"]

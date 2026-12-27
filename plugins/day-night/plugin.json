@@ -5,7 +5,7 @@
   "api": 1,
   "description": "Changes to a light theme in the morning and back to a dark one in the evening.",
   "author": "Windgate",
-  "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/day-night",
+  "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/day-night",
   "license": "MIT",
   "main": "main.lua"
 }

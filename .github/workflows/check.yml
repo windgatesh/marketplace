@@ -12,8 +12,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          path: plugins
+          path: new
+          fetch-depth: 2
           persist-credentials: false
+
+      - name: Get the published plugins
+        run: git -C new worktree add ../old HEAD^1
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -26,6 +30,10 @@ jobs:
           go-version-file: windgate/go.mod
           cache-dependency-path: windgate/go.sum
 
-      - name: Check every plugin
+      - name: Review the plugins
         working-directory: windgate
-        run: go run ./cmd/pluginkit check ../plugins/plugins/*/
+        run: go run ./cmd/pluginkit review ../old/plugins ../new/plugins
+
+      - name: Check the templates
+        working-directory: windgate
+        run: go run ./cmd/pluginkit check ../new/templates/*/
