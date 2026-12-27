@@ -1,0 +1,155 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "id": "day-night",
+      "name": "Day and Night",
+      "version": "1.0.0",
+      "api": 1,
+      "description": "Changes to a light theme in the morning and back to a dark one in the evening.",
+      "author": "Windgate",
+      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/day-night",
+      "license": "MIT",
+      "main": "main.lua",
+      "archive": "archives/day-night-1.0.0-3fb2a2d4842c.zip",
+      "sha256": "3fb2a2d4842cf3dfa835e9d113f7cb7deec5253843e2e145bb4aa1e9ea862be4",
+      "size": 840
+    },
+    {
+      "id": "disk-watch",
+      "name": "Disk Watch",
+      "version": "1.0.0",
+      "api": 1,
+      "description": "Warns you when a server you connect to has a disk that is almost full.",
+      "author": "Windgate",
+      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/disk-watch",
+      "license": "MIT",
+      "main": "main.lua",
+      "permissions": [
+        "run",
+        "sessions"
+      ],
+      "archive": "archives/disk-watch-1.0.0-e484bfdb231c.zip",
+      "sha256": "e484bfdb231cb3bdc5980e30d420a9e711f29335debb54fbfe64ea27d55e3b2b",
+      "size": 1007
+    },
+    {
+      "id": "docker-status",
+      "name": "Docker Status",
+      "version": "1.0.0",
+      "api": 1,
+      "description": "Shows how many containers run on the server you are in, and lists them from the terminal menu.",
+      "author": "Windgate",
+      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/docker-status",
+      "license": "MIT",
+      "main": "main.lua",
+      "permissions": [
+        "run",
+        "sessions",
+        "terminal.write"
+      ],
+      "archive": "archives/docker-status-1.0.0-0850e69c7369.zip",
+      "sha256": "0850e69c736928e205d0281a235df14194c6af7b90784f95522ee46779860748",
+      "size": 882
+    },
+    {
+      "id": "log-colors",
+      "name": "Log Colors",
+      "version": "1.0.0",
+      "api": 1,
+      "description": "Colors log levels and HTTP errors in the terminal.",
+      "author": "Windgate",
+      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/log-colors",
+      "license": "MIT",
+      "main": "main.lua",
+      "archive": "archives/log-colors-1.0.0-4ca42dadd193.zip",
+      "sha256": "4ca42dadd1930079d6825e5ffc484181e5e335f827be675bce8aae47cfbf1524",
+      "size": 572
+    },
+    {
+      "id": "tidal",
+      "name": "Tidal",
+      "version": "1.0.0",
+      "api": 1,
+      "description": "Two calm sea themes: Deep Tide for the night and Low Tide for the day.",
+      "author": "Windgate",
+      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/tidal",
+      "license": "MIT",
+      "themes": [
+        "themes/deep-tide.json",
+        "themes/low-tide.json"
+      ],
+      "archive": "archives/tidal-1.0.0-b5f01d61213f.zip",
+      "sha256": "b5f01d61213f10ca88f0e3eb7af367cabb2e2a372567f76d3af185e98a3d52ea",
+      "size": 1268,
+      "looks": [
+        {
+          "name": "Deep Tide",
+          "type": "dark",
+          "colors": {
+            "accent": "#5cc8c2",
+            "content": "#0a1318",
+            "danger": "#ee7f7b",
+            "faint": "#58717a",
+            "muted": "#8fa9b0",
+            "success": "#7fd1a0",
+            "text": "#dbe9ec",
+            "warning": "#e8c47a",
+            "window": "#0e1a20"
+          },
+          "terminal": {
+            "black": "#1d2f37",
+            "blue": "#6fb2e6",
+            "brightBlack": "#4d6670",
+            "brightBlue": "#94c9f2",
+            "brightCyan": "#86dcd7",
+            "brightGreen": "#9fe0b8",
+            "brightMagenta": "#cfb7f3",
+            "brightRed": "#f79c98",
+            "brightWhite": "#f0f7f8",
+            "brightYellow": "#f3d798",
+            "cyan": "#5cc8c2",
+            "green": "#7fd1a0",
+            "magenta": "#b99be8",
+            "red": "#ee7f7b",
+            "white": "#c3d5d9",
+            "yellow": "#e8c47a"
+          }
+        },
+        {
+          "name": "Low Tide",
+          "type": "light",
+          "colors": {
+            "accent": "#12797a",
+            "content": "#f7fafa",
+            "danger": "#bd3c3a",
+            "faint": "#8a9da2",
+            "muted": "#53696f",
+            "success": "#2c7d52",
+            "text": "#1b2f35",
+            "warning": "#93650f",
+            "window": "#e6eeee"
+          },
+          "terminal": {
+            "black": "#1b2f35",
+            "blue": "#22659f",
+            "brightBlack": "#53696f",
+            "brightBlue": "#357ab6",
+            "brightCyan": "#1f8f90",
+            "brightGreen": "#3a9365",
+            "brightMagenta": "#8b5cbe",
+            "brightRed": "#d4514e",
+            "brightWhite": "#a9b8bb",
+            "brightYellow": "#aa7a1d",
+            "cyan": "#12797a",
+            "green": "#2c7d52",
+            "magenta": "#7547a8",
+            "red": "#bd3c3a",
+            "white": "#8a9da2",
+            "yellow": "#93650f"
+          }
+        }
+      ]
+    }
+  ]
+}
