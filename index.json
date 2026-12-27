@@ -11,9 +11,9 @@
       "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/day-night",
       "license": "MIT",
       "main": "main.lua",
-      "archive": "archives/day-night-1.0.0-3fb2a2d4842c.zip",
-      "sha256": "3fb2a2d4842cf3dfa835e9d113f7cb7deec5253843e2e145bb4aa1e9ea862be4",
-      "size": 840
+      "archive": "archives/day-night-1.0.0-56519af6edb3.zip",
+      "sha256": "56519af6edb37b9d55efdeb74b3c60f7fd6103de7ee66625536e94936a3edfd9",
+      "size": 836
     },
     {
       "id": "disk-watch",
@@ -29,9 +29,9 @@
         "run",
         "sessions"
       ],
-      "archive": "archives/disk-watch-1.0.0-e484bfdb231c.zip",
-      "sha256": "e484bfdb231cb3bdc5980e30d420a9e711f29335debb54fbfe64ea27d55e3b2b",
-      "size": 1007
+      "archive": "archives/disk-watch-1.0.0-411ad7f81dc7.zip",
+      "sha256": "411ad7f81dc7b13bbbe2325d8fefd36d06d85a58b14dc1d4d94e0ad1536fa1cd",
+      "size": 1003
     },
     {
       "id": "docker-status",
@@ -48,9 +48,9 @@
         "sessions",
         "terminal.write"
       ],
-      "archive": "archives/docker-status-1.0.0-0850e69c7369.zip",
-      "sha256": "0850e69c736928e205d0281a235df14194c6af7b90784f95522ee46779860748",
-      "size": 882
+      "archive": "archives/docker-status-1.0.0-1293af7baf04.zip",
+      "sha256": "1293af7baf046d241c82b35cfb8e36d85295a3aa7b777a6fa621c786d3e166f2",
+      "size": 883
     },
     {
       "id": "log-colors",
@@ -62,9 +62,9 @@
       "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/log-colors",
       "license": "MIT",
       "main": "main.lua",
-      "archive": "archives/log-colors-1.0.0-4ca42dadd193.zip",
-      "sha256": "4ca42dadd1930079d6825e5ffc484181e5e335f827be675bce8aae47cfbf1524",
-      "size": 572
+      "archive": "archives/log-colors-1.0.0-765aab348e31.zip",
+      "sha256": "765aab348e316bb170afa258ece8a3d75185f320521dbccde4feadc55c11a933",
+      "size": 571
     },
     {
       "id": "tidal",
@@ -79,9 +79,9 @@
         "themes/deep-tide.json",
         "themes/low-tide.json"
       ],
-      "archive": "archives/tidal-1.0.0-b5f01d61213f.zip",
-      "sha256": "b5f01d61213f10ca88f0e3eb7af367cabb2e2a372567f76d3af185e98a3d52ea",
-      "size": 1268,
+      "archive": "archives/tidal-1.0.0-572fd2f53cb2.zip",
+      "sha256": "572fd2f53cb2f939e85e03f5efed17fc511702fdfdd79c768a6f208cd01d2cb0",
+      "size": 1263,
       "looks": [
         {
           "name": "Deep Tide",
