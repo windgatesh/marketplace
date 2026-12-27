@@ -1,11 +1,14 @@
 {
   "id": "tidal",
   "name": "Tidal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "api": 1,
-  "description": "Two calm sea themes: Deep Tide for the night and Low Tide for the day.",
+  "description": "Changed only to try the check.",
   "author": "Windgate",
   "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/tidal",
   "license": "MIT",
-  "themes": ["themes/deep-tide.json", "themes/low-tide.json"]
+  "themes": [
+    "themes/deep-tide.json",
+    "themes/low-tide.json"
+  ]
 }

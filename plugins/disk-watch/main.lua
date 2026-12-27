@@ -1,4 +1,4 @@
-local limit = 90
+local limit = 95
 
 local function full_disks(session)
   local result, problem = session:run("df -P -x tmpfs -x devtmpfs -x squashfs -x overlay 2>/dev/null || df -P")
