@@ -1,0 +1,12 @@
+{
+  "id": "docker-status",
+  "name": "Docker Status",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Shows how many containers run on the server you are in, and lists them from the terminal menu.",
+  "author": "Windgate",
+  "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/docker-status",
+  "license": "MIT",
+  "main": "main.lua",
+  "permissions": ["run", "sessions", "terminal.write"]
+}

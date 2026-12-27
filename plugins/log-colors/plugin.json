@@ -1,0 +1,11 @@
+{
+  "id": "log-colors",
+  "name": "Log Colors",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Colors log levels and HTTP errors in the terminal.",
+  "author": "Windgate",
+  "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/log-colors",
+  "license": "MIT",
+  "main": "main.lua"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Deep Tide",
+  "type": "dark",
+  "colors": {
+    "window": "#0e1a20",
+    "content": "#0a1318",
+    "text": "#dbe9ec",
+    "muted": "#8fa9b0",
+    "faint": "#58717a",
+    "accent": "#5cc8c2",
+    "success": "#7fd1a0",
+    "warning": "#e8c47a",
+    "danger": "#ee7f7b"
+  },
+  "terminal": {
+    "black": "#1d2f37",
+    "red": "#ee7f7b",
+    "green": "#7fd1a0",
+    "yellow": "#e8c47a",
+    "blue": "#6fb2e6",
+    "magenta": "#b99be8",
+    "cyan": "#5cc8c2",
+    "white": "#c3d5d9",
+    "brightBlack": "#4d6670",
+    "brightRed": "#f79c98",
+    "brightGreen": "#9fe0b8",
+    "brightYellow": "#f3d798",
+    "brightBlue": "#94c9f2",
+    "brightMagenta": "#cfb7f3",
+    "brightCyan": "#86dcd7",
+    "brightWhite": "#f0f7f8"
+  }
+}

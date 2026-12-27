@@ -1,0 +1,5 @@
+windgate.highlight([[\b(fatal|panic|critical|emerg)\b]], "magenta")
+windgate.highlight([[\b(error|err|failed|failure)\b]], "red")
+windgate.highlight([[\b(warn|warning)\b]], "yellow")
+windgate.highlight([["\s5\d\d\b]], "red")
+windgate.highlight([["\s4\d\d\b]], "yellow")

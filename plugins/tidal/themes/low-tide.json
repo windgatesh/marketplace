@@ -1,0 +1,33 @@
+{
+  "name": "Low Tide",
+  "type": "light",
+  "colors": {
+    "window": "#e6eeee",
+    "content": "#f7fafa",
+    "text": "#1b2f35",
+    "muted": "#53696f",
+    "faint": "#8a9da2",
+    "accent": "#12797a",
+    "success": "#2c7d52",
+    "warning": "#93650f",
+    "danger": "#bd3c3a"
+  },
+  "terminal": {
+    "black": "#1b2f35",
+    "red": "#bd3c3a",
+    "green": "#2c7d52",
+    "yellow": "#93650f",
+    "blue": "#22659f",
+    "magenta": "#7547a8",
+    "cyan": "#12797a",
+    "white": "#8a9da2",
+    "brightBlack": "#53696f",
+    "brightRed": "#d4514e",
+    "brightGreen": "#3a9365",
+    "brightYellow": "#aa7a1d",
+    "brightBlue": "#357ab6",
+    "brightMagenta": "#8b5cbe",
+    "brightCyan": "#1f8f90",
+    "brightWhite": "#a9b8bb"
+  }
+}
