@@ -8,12 +8,12 @@
       "api": 1,
       "description": "Changes to a light theme in the morning and back to a dark one in the evening.",
       "author": "Windgate",
-      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/day-night",
+      "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/day-night",
       "license": "MIT",
       "main": "main.lua",
-      "archive": "archives/day-night-1.0.0-56519af6edb3.zip",
-      "sha256": "56519af6edb37b9d55efdeb74b3c60f7fd6103de7ee66625536e94936a3edfd9",
-      "size": 836
+      "archive": "archives/day-night-1.0.0-dd42f8995bf1.zip",
+      "sha256": "dd42f8995bf1c41a686e269147a2766bf594bbea71090ab67aa5c54fe277d488",
+      "size": 841
     },
     {
       "id": "disk-watch",
@@ -22,16 +22,16 @@
       "api": 1,
       "description": "Warns you when a server you connect to has a disk that is almost full.",
       "author": "Windgate",
-      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/disk-watch",
+      "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/disk-watch",
       "license": "MIT",
       "main": "main.lua",
       "permissions": [
         "run",
         "sessions"
       ],
-      "archive": "archives/disk-watch-1.0.0-411ad7f81dc7.zip",
-      "sha256": "411ad7f81dc7b13bbbe2325d8fefd36d06d85a58b14dc1d4d94e0ad1536fa1cd",
-      "size": 1003
+      "archive": "archives/disk-watch-1.0.0-b41b6dd3522a.zip",
+      "sha256": "b41b6dd3522a5a74bb29b22af7a21ab9dae51e4e0ff4d5cd123badca384ccd80",
+      "size": 1010
     },
     {
       "id": "docker-status",
@@ -40,7 +40,7 @@
       "api": 1,
       "description": "Shows how many containers run on the server you are in, and lists them from the terminal menu.",
       "author": "Windgate",
-      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/docker-status",
+      "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/docker-status",
       "license": "MIT",
       "main": "main.lua",
       "permissions": [
@@ -48,9 +48,9 @@
         "sessions",
         "terminal.write"
       ],
-      "archive": "archives/docker-status-1.0.0-1293af7baf04.zip",
-      "sha256": "1293af7baf046d241c82b35cfb8e36d85295a3aa7b777a6fa621c786d3e166f2",
-      "size": 883
+      "archive": "archives/docker-status-1.0.0-f5672d8385d4.zip",
+      "sha256": "f5672d8385d4059f116ae14d0b62ab7f5223098ad1b3ac2f0dac456b65c154ef",
+      "size": 892
     },
     {
       "id": "log-colors",
@@ -59,12 +59,12 @@
       "api": 1,
       "description": "Colors log levels and HTTP errors in the terminal.",
       "author": "Windgate",
-      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/log-colors",
+      "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/log-colors",
       "license": "MIT",
       "main": "main.lua",
-      "archive": "archives/log-colors-1.0.0-765aab348e31.zip",
-      "sha256": "765aab348e316bb170afa258ece8a3d75185f320521dbccde4feadc55c11a933",
-      "size": 571
+      "archive": "archives/log-colors-1.0.0-543008b7b123.zip",
+      "sha256": "543008b7b1236c6cb3e57f6c31989d5d7dea71f3cd4a8be81582258a8b53f41f",
+      "size": 576
     },
     {
       "id": "tidal",
@@ -73,15 +73,15 @@
       "api": 1,
       "description": "Two calm sea themes: Deep Tide for the night and Low Tide for the day.",
       "author": "Windgate",
-      "homepage": "https://github.com/windgatesh/plugins/tree/main/plugins/tidal",
+      "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/tidal",
       "license": "MIT",
       "themes": [
         "themes/deep-tide.json",
         "themes/low-tide.json"
       ],
-      "archive": "archives/tidal-1.0.0-572fd2f53cb2.zip",
-      "sha256": "572fd2f53cb2f939e85e03f5efed17fc511702fdfdd79c768a6f208cd01d2cb0",
-      "size": 1263,
+      "archive": "archives/tidal-1.0.0-c20a9e959b0b.zip",
+      "sha256": "c20a9e959b0b46fc07e4eb843e1431d313c05b24f502cfdc127bc328d8d6bdbf",
+      "size": 1269,
       "looks": [
         {
           "name": "Deep Tide",
