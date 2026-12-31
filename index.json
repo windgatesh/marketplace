@@ -4,21 +4,21 @@
     {
       "id": "day-night",
       "name": "Day and Night",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "api": 1,
       "description": "Changes to a light theme in the morning and back to a dark one in the evening.",
       "author": "Windgate",
       "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/day-night",
       "license": "MIT",
       "main": "main.lua",
-      "archive": "archives/day-night-1.0.0-dd42f8995bf1.zip",
-      "sha256": "dd42f8995bf1c41a686e269147a2766bf594bbea71090ab67aa5c54fe277d488",
-      "size": 841
+      "archive": "archives/day-night-1.0.1-ccf991b8c9e6.zip",
+      "sha256": "ccf991b8c9e6848caa1dd94ba6bfd08c6e1ac5daeae9e2366d45d4e8e344b4c1",
+      "size": 1369
     },
     {
       "id": "disk-watch",
       "name": "Disk Watch",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "api": 1,
       "description": "Warns you when a server you connect to has a disk that is almost full.",
       "author": "Windgate",
@@ -29,14 +29,14 @@
         "run",
         "sessions"
       ],
-      "archive": "archives/disk-watch-1.0.0-b41b6dd3522a.zip",
-      "sha256": "b41b6dd3522a5a74bb29b22af7a21ab9dae51e4e0ff4d5cd123badca384ccd80",
-      "size": 1010
+      "archive": "archives/disk-watch-1.0.1-bc386c1359bd.zip",
+      "sha256": "bc386c1359bddf7e0dca5db7f2c8777d9809cc4e4bd7afee90d6c82f010eda83",
+      "size": 1462
     },
     {
       "id": "docker-status",
       "name": "Docker Status",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "api": 1,
       "description": "Shows how many containers run on the server you are in, and lists them from the terminal menu.",
       "author": "Windgate",
@@ -48,28 +48,28 @@
         "sessions",
         "terminal.write"
       ],
-      "archive": "archives/docker-status-1.0.0-f5672d8385d4.zip",
-      "sha256": "f5672d8385d4059f116ae14d0b62ab7f5223098ad1b3ac2f0dac456b65c154ef",
-      "size": 892
+      "archive": "archives/docker-status-1.0.1-855354f2c9c8.zip",
+      "sha256": "855354f2c9c81e9fcb7bb552bafcdacbd3b5dca48bb15072c477f9af6f5e5d8d",
+      "size": 1336
     },
     {
       "id": "log-colors",
       "name": "Log Colors",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "api": 1,
       "description": "Colors log levels and HTTP errors in the terminal.",
       "author": "Windgate",
       "homepage": "https://github.com/windgatesh/marketplace/tree/main/plugins/log-colors",
       "license": "MIT",
       "main": "main.lua",
-      "archive": "archives/log-colors-1.0.0-543008b7b123.zip",
-      "sha256": "543008b7b1236c6cb3e57f6c31989d5d7dea71f3cd4a8be81582258a8b53f41f",
-      "size": 576
+      "archive": "archives/log-colors-1.0.1-46774e42052e.zip",
+      "sha256": "46774e42052e5bbad6952b8258b245ccb6dad4e8d39194211986f8feefdcfb4b",
+      "size": 998
     },
     {
       "id": "tidal",
       "name": "Tidal",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "api": 1,
       "description": "Two calm sea themes: Deep Tide for the night and Low Tide for the day.",
       "author": "Windgate",
@@ -79,9 +79,9 @@
         "themes/deep-tide.json",
         "themes/low-tide.json"
       ],
-      "archive": "archives/tidal-1.0.0-c20a9e959b0b.zip",
-      "sha256": "c20a9e959b0b46fc07e4eb843e1431d313c05b24f502cfdc127bc328d8d6bdbf",
-      "size": 1269,
+      "archive": "archives/tidal-1.0.1-18b3d933e2d8.zip",
+      "sha256": "18b3d933e2d82ac8127692ffb9af3e7dd05cbfa4fc8c3c83272d33bcece9d917",
+      "size": 1590,
       "looks": [
         {
           "name": "Deep Tide",
