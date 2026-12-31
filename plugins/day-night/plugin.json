@@ -1,7 +1,7 @@
 {
   "id": "day-night",
   "name": "Day and Night",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "api": 1,
   "description": "Changes to a light theme in the morning and back to a dark one in the evening.",
   "author": "Windgate",

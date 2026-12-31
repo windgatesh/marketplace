@@ -1,7 +1,7 @@
 {
   "id": "disk-watch",
   "name": "Disk Watch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "api": 1,
   "description": "Warns you when a server you connect to has a disk that is almost full.",
   "author": "Windgate",
