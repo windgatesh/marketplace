@@ -15,6 +15,10 @@ Already have a VS Code theme? Put its `.json` in your `themes` folder. Windgate 
 
 The [plugin guide](https://github.com/windgatesh/windgate/blob/main/docs/plugins.md) has every field, permission and function.
 
+Write in `README.md` what it does and how to use it. Windgate shows it on your plugin's page. Text, lists, tables, code and links work. Images and HTML are left out.
+
+If you want your own background on that page, add `banner.png` or `banner.jpg`, about 1600 x 400 and up to 2 MB. Without one, Windgate draws its own.
+
 ## 2. Try it
 
 In Windgate, open **Settings › Plugins › Plugins folder**, copy your folder there, press **Reload** and turn it on.

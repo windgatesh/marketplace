@@ -1,6 +1,6 @@
 # Windgate marketplace
 
-Plugins and themes for [Windgate](https://github.com/windgatesh/windgate). Install them from **Settings › Plugins › Marketplace**.
+Plugins and themes for [Windgate](https://github.com/windgatesh/windgate). Install them from the **Marketplace** in the sidebar (`Alt+7`).
 
 - **[See them all](plugins)**
 - **[Publish yours](CONTRIBUTING.md)**
